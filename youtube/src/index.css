@@ -1,0 +1,42 @@
+
+:root {
+  --bg-main: #ffffff;
+  --bg-card: #ffffff;
+  --bg-hover: #f2f2f2;
+  --youtube-red: #ff0000;
+  --youtube-red-hover: #cc0000;
+  --text-main: #0f0f0f;
+  --text-muted: #606060;
+  --border-color: #e5e5e5;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body {
+  width: 100%;
+  min-height: 100%;
+  background: #ffffff;
+  color: #0f0f0f;
+  font-family: Arial, sans-serif;
+}
+
+#root {
+  width: 100%;
+  min-height: 100vh;
+  max-width: none;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  overflow-x: hidden;
+}
+
+button {
+  cursor: pointer;
+}

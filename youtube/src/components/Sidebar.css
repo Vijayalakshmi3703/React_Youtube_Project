@@ -1,0 +1,30 @@
+
+.sidebar {
+    background: #ffffff !important;
+    color: #0f0f0f;
+    border-right: 1px solid #eeeeee;
+}
+
+.sidebar-link {
+    display: flex;
+    align-items: center;
+    padding: 14px 18px;
+    margin: 5px 10px;
+    color: #0f0f0f !important;
+    text-decoration: none;
+    font-size: 16px;
+    border-radius: 10px;
+    transition: 0.2s;
+}
+
+.sidebar-link:hover {
+    background: #f2f2f2 !important;
+    color: #ff0000 !important;
+}
+
+.sidebar hr {
+    border: none;
+    height: 1px;
+    background: #eeeeee;
+    margin: 15px 20px;
+}

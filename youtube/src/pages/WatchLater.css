@@ -1,0 +1,49 @@
+
+.watch-later-page {
+    padding: 25px;
+    width: 100%;
+    box-sizing: border-box;
+    color: white;
+}
+
+.watch-later-page h1 {
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+
+.watch-count {
+    color: #aaa;
+    margin-bottom: 25px;
+}
+
+.watch-later-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+    gap: 20px;
+}
+
+.watch-later-card {
+    background: #202020;
+    padding: 10px;
+    border-radius: 12px;
+}
+
+.remove-watch-btn {
+    background: #333;
+    color: white;
+    border: none;
+    padding: 10px 18px;
+    border-radius: 20px;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+.remove-watch-btn:hover {
+    background: #cc0000;
+}
+
+@media (max-width: 600px) {
+    .watch-later-grid {
+        grid-template-columns: 1fr;
+    }
+}

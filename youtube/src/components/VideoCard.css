@@ -1,0 +1,67 @@
+
+.video-link {
+    text-decoration: none;
+    color: white;
+}
+
+.video-card {
+    width: 100%;
+    background: #212121;
+    color: white;
+    border-radius: 12px;
+    overflow: hidden;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.video-card:hover {
+    transform: translateY(-3px);
+    background: #303030;
+}
+
+.thumbnail {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    display: block;
+    border-radius: 12px;
+}
+
+.video-info {
+    padding: 14px;
+}
+
+.video-info h3 {
+    color: #ffffff;
+    font-size: 16px;
+    font-weight: 600;
+    margin-bottom: 8px;
+    line-height: 1.4;
+}
+
+.video-info p {
+    color: #aaaaaa;
+    font-size: 14px;
+    margin-top: 6px;
+}
+
+
+/* FORCE BLACK VIDEO CARDS */
+
+.video-card {
+    background-color: #212121 !important;
+    color: #ffffff !important;
+    border: 1px solid #303030 !important;
+}
+
+.video-card .video-info {
+    background-color: #212121 !important;
+}
+
+.video-card .video-info h3 {
+    color: #ffffff !important;
+}
+
+.video-card .video-info p {
+    color: #aaaaaa !important;
+}
