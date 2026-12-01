@@ -1,7 +1,7 @@
 import { useEffect, useState } from "react";
 import { getAllVideos } from "../services/VideoApi";
 import VideoCard from "../components/VideoCard";
-import "./index.css"
+import "./Home.css"
 
 function Home({ searchTerm }) {
 
